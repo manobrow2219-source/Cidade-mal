@@ -1,0 +1,10 @@
+export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
+export PATH=$JAVA_HOME/bin:$PATH1. Abra no GitHub Codespaces
+2. Rode:
+flutter pub get
+
+3. Depois:
+flutter build apk --release
+
+O APK ficará em:
+build/app/outputs/flutter-apk/

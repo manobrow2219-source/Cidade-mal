@@ -1,0 +1,19 @@
+# Integração inicial SA-MP + Flutter
+
+Este projeto contém:
+- Tela Flutter original (Cidade-alerta)
+- Assets do SA-MP
+- jniLibs (.so)
+- cpp / JNI
+- Manifest de referência
+
+As partes mais importantes do motor do jogo foram copiadas do projeto SA-MP quebrado para dentro do projeto Flutter.
+
+IMPORTANTE:
+Esse projeto ainda pode precisar de:
+- ajustes Gradle
+- integração Activity Java/Kotlin
+- permissões Android
+- configuração CMake/JNI
+
+Mas agora os arquivos essenciais do motor do jogo já estão juntos no mesmo projeto.

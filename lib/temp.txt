@@ -1,0 +1,8 @@
+void registrar() {
+Navigator.push(
+context,
+MaterialPageRoute(
+builder: (context) => const RegisterPage(),
+),
+);
+}
